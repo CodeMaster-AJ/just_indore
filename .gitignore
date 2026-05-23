@@ -1,0 +1,14 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Uploads (keep dirs, ignore files)
+uploads/logos/*
+uploads/covers/*
+uploads/gallery/*
+!uploads/*/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
